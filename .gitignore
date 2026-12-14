@@ -1,0 +1,65 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# LaTeX build output
+*.pdf
+*.aux
+*.log
+*.out
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+.claude/settings.local.json
+
+# Personal application output. Remove these lines only if your remote is PRIVATE
+# and you want version history of your drafts.
+cv/cv_*.tex
+!cv/cv_master.tex
+statements/*
+!statements/statement_example.tex
+emails/*
+!emails/.gitkeep
+recommenders/*
+program_research/*.json
+faculty_research/*.json
+grad_tracker.csv
+faculty_tracker.csv
+recommenders.csv
+
+# Source documents (transcripts, scores, letters): never commit
+documents/**
+!documents/README.md
+!documents/**/.gitkeep
+
+# gradassist privacy acknowledgement (per machine)
+.gradassist_ack
+
+# More personal output (keep templates and READMEs only)
+cv/*
+!cv/cv_master.tex
+!cv/.gitkeep
+!statements/.gitkeep
+!emails/fee_waivers/
+emails/fee_waivers/*
+!emails/fee_waivers/README.md
+!emails/fee_waivers/_template.md
+program_research/*
+!program_research/.gitkeep
+faculty_research/*
+!faculty_research/.gitkeep
+recommenders/*
+!recommenders/.gitkeep
+trackers/*
+!trackers/README.md

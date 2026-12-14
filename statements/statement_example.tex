@@ -1,0 +1,48 @@
+%% Statement template (SOP / personal statement / research statement)
+%% Copy to sop_<school>_<program>.tex, ps_<school>_<program>.tex or rs_<school>_<program>.tex
+%% Compile: lualatex -interaction=nonstopmode <file>.tex
+%% Measure: python3 tools/statement_check.py statements/<file>.tex --words <limit>
+%%
+%% PROMPT (paste verbatim from the program page):
+%%   ...
+%% LIMIT: ... words / ... pages
+%% PROGRAM: <University> - <Program> (<Degree>), deadline YYYY-MM-DD
+
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=1in]{geometry}
+\usepackage{fontspec}
+% Times-like serif: TeX Gyre Termes if installed (tlmgr install tex-gyre), else the system's
+% Times New Roman, else Latin Modern (the fontspec default).
+\IfFontExistsTF{TeX Gyre Termes}{\setmainfont{TeX Gyre Termes}}{%
+  \IfFontExistsTF{Times New Roman}{\setmainfont{Times New Roman}}{}}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{8pt}
+\linespread{1.08}
+\pagestyle{empty}
+
+\begin{document}
+
+% BEGIN-NOCOUNT (header lines are excluded by tools/statement_check.py)
+\begin{center}
+{\large\textbf{Statement of Purpose}}\\[2pt]
+Your Name \,\textperiodcentered\, Applicant to the <Program>, <University>
+\end{center}
+% END-NOCOUNT
+
+% 1. Opening + direction (~120 words): a research question or moment from the work itself; end with the direction.
+Opening paragraph.
+
+% 2. Research experience (~450 words): one research-story unit per project, closest to the program first.
+Research paragraph one.
+
+Research paragraph two.
+
+% 3. Why this program (~250 words): 2-3 faculty with verified, specific connections; 1-2 real resources.
+Program and faculty paragraph.
+
+% 4. Goals + close (~100 words).
+Closing paragraph.
+
+\end{document}

@@ -1,0 +1,102 @@
+%% Academic CV (MASTER: source of truth for facts)
+%% Tailored copies: cv_<school>_<program>.tex
+%% Compile: lualatex -interaction=nonstopmode cv_master.tex
+
+\documentclass[11pt,a4paper,sans]{moderncv}
+\moderncvstyle{banking}
+\moderncvcolor{blue}
+
+\renewcommand*{\namefont}{\fontsize{30}{32}\bfseries\upshape}
+\colorlet{firstnamecolor}{color1}
+\colorlet{lastnamecolor}{color1}
+\colorlet{namecolor}{color1}
+\renewcommand*{\sectionstyle}[1]{{\sectionfont\color{color1}#1}}
+\renewcommand*{\labelitemi}{\strut\textcolor{color1}{\large\rmfamily\textbullet}}
+
+\usepackage[utf8]{inputenc}
+\ifpdftex\usepackage[T1]{fontenc}\fi
+\AtEndPreamble{\hypersetup{
+    colorlinks=true, linkcolor=blue, urlcolor=blue,
+    pdftitle={Academic CV}, pdfpagemode=UseNone,
+}}
+\usepackage[scale=0.82]{geometry}
+\usepackage{needspace}
+
+\name{First}{Last}
+\address{City, Country}{}{}
+\phone[mobile]{(+00) 000 0000000}
+\email{you@example.com}
+\extrainfo{\urlstyle{same}\href{https://github.com/your-username}{\nolinkurl{https://github.com/your-username}}}
+
+\begin{document}
+\makecvtitle
+
+\vspace{-4pt}
+\small{\textbf{Research interests:} TODO, one line, in your own words.}
+
+% ============================================================
+\section{Education}
+\vspace{1pt}
+\begin{itemize}
+\needspace{5\baselineskip}
+\item{\cventry{Start--End}{Degree, Honors}{Institution}{City, Country}{}{\vspace{1pt}
+GPA: X.XX/4.00. Scholarships and honors.\\
+Relevant coursework: TODO.\\
+Thesis / final-year project: TODO.
+}}
+\end{itemize}
+
+% ============================================================
+\section{Publications}
+\vspace{1pt}
+\begin{enumerate}
+\item {\textbf{Y. Lastname} et al. (Year). ``Title.'' \textit{Venue}. \href{https://doi.org/xx}{doi:xx}}
+\end{enumerate}
+
+% ============================================================
+\section{Research Experience}
+\vspace{3pt}
+\begin{itemize}
+\needspace{5\baselineskip}
+\item{\cventry{Start--Present}{Research Assistant}{Lab, Institution}{City}{}{\vspace{1pt}
+\begin{itemize}
+    \item {What you built or studied, with what methods}
+    \item {Outcome: paper, tool or result}
+\end{itemize}}}
+\end{itemize}
+
+% ============================================================
+\section{Selected Projects}
+\vspace{1pt}
+\begin{itemize}
+\item \textbf{Project name} (dates): one or two lines on what, how and the result.
+\end{itemize}
+
+% ============================================================
+\section{Teaching Experience}
+\vspace{3pt}
+\begin{itemize}
+\needspace{4\baselineskip}
+\item{\cventry{Start--End}{Teaching Assistant, Course}{Institution}{City}{}{\vspace{1pt}
+What you did.
+}}
+\end{itemize}
+
+% ============================================================
+\section{Honors and Awards}
+\vspace{1pt}
+\begin{itemize}
+\item{\textbf{Award}, awarding body (Year)}
+\end{itemize}
+
+% ============================================================
+\section{Technical Skills}
+\vspace{1pt}
+\begin{itemize}
+\item \textbf{Programming:} TODO
+\item \textbf{Methods:} TODO
+\item \textbf{Tools:} TODO
+\item \textbf{Languages:} TODO
+\end{itemize}
+
+\end{document}

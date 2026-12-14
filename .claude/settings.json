@@ -1,0 +1,40 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(grad-application-assistant)",
+      "Bash(python3 tools/status.py:*)",
+      "Bash(python3 tools/statement_check.py:*)",
+      "Bash(python3 tools/verify_pdf.py:*)",
+      "Bash(python3 tools/posting_guard.py:*)",
+      "Bash(python3 tools/fetch_page.py:*)",
+      "Bash(python3 tools/robots_check.py:*)",
+      "Bash(lualatex -interaction=nonstopmode:*)"
+    ],
+    "ask": [
+      "Edit(.claude/settings.json)",
+      "Edit(.claude/settings.local.json)",
+      "Edit(.claude/commands/**)",
+      "Edit(.claude/agents/**)",
+      "Edit(tools/**)",
+      "Bash(git push:*)"
+    ],
+    "deny": [
+      "Read(.env)",
+      "Read(.env.*)",
+      "Read(~/.ssh/**)",
+      "Read(~/.aws/**)",
+      "Read(~/.gnupg/**)",
+      "Bash(curl -d:*)",
+      "Bash(curl --data:*)",
+      "Bash(curl -F:*)",
+      "Bash(curl --form:*)",
+      "Bash(curl -X POST:*)",
+      "Bash(curl --request POST:*)",
+      "Bash(wget --post-data:*)",
+      "Bash(scp:*)",
+      "Bash(sftp:*)",
+      "Bash(ssh:*)",
+      "Bash(nc:*)"
+    ]
+  }
+}
